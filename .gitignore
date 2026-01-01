@@ -1,0 +1,8 @@
+# Secrets
+Secrets.xcconfig
+
+# Xcode temporary files
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
